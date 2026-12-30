@@ -2,7 +2,13 @@
 
 What changed in each commit, newest first.
 
-## Documentation update (2026-12-29)
+## Key findings update (2026-12-29)
+
+- Expanded the key findings in `README.md` from five to eight after a review of the exploratory analysis
+- Added findings on leftover stock, waste concentration and seasonality
+- Added units wasted to the waste reason table, and a comparison of shelf life across food categories
+
+## Documentation update (2026-12-29, `549138c`)
 
 - Rewrote `README.md` with the dataset, key findings, test results, cleaning steps, limitations and setup instructions
 - Added this changelog

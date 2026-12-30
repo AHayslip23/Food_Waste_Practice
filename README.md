@@ -19,20 +19,33 @@ A practice data analysis project that looks at where food waste comes from in fo
 
 **1. Over-ordering is common to every business type.** About 18% of purchased units went unsold. Each business type had leftovers on 60–64% of records and ran out on 35–37%, so purchases rarely matched demand exactly.
 
-**2. Prepared food is the biggest source of waste.** It accounts for about 29% of all wasted units (12,330 of 42,759). When prepared food was left over, an average of 32% of the leftover stock was wasted, compared with 16–24% for other categories.
+**2. The amount left over drives the amount wasted.** Remaining stock and waste quantity are very strongly correlated (r = 0.95), while daily demand has almost no correlation with waste quantity (r = -0.04). About 27% of all leftover units were wasted.
 
-**3. Shelf life and storage temperature are linked to how much is wasted.** Among records with waste, a shorter shelf life (rho = -0.28) and warmer storage (rho = 0.19) went with a higher waste rate. Both are modest relationships.
+**3. Overproduction causes most of the waste by volume.** It is the recorded reason on about a third of records with waste, but accounts for 65% of wasted units. Expiry is nearly as common but involves much smaller amounts.
 
-**4. Business type makes little difference.** Waste rate did not differ significantly between business types (adjusted p = 0.39).
+| Waste reason | Records | Share of records | Units wasted | Share of units |
+|---|---|---|---|---|
+| Overproduction | 1,430 | 33.8% | 27,815 | 65.1% |
+| Expired | 1,301 | 30.8% | 9,054 | 21.2% |
+| Low Demand | 1,191 | 28.2% | 3,764 | 8.8% |
+| Storage Issue | 308 | 7.3% | 2,126 | 5.0% |
 
-**5. Overproduction and expiry are the top recorded reasons.**
+**4. A small share of records creates most of the waste.** The 10% of records with the most waste account for 57% of all wasted units, and the top 1% account for 22%.
 
-| Waste reason | Records | Share |
+**5. Prepared food is the biggest source of waste, and short shelf life appears to be why.** Prepared food accounts for about 29% of wasted units (12,330 of 42,759) but only 19% of purchases. It also has the shortest shelf life, at three days or less. When foods with the same shelf life are compared, every category wastes a similar share of its leftovers.
+
+| Shelf life | Average share of leftovers wasted | Range across food categories |
 |---|---|---|
-| Overproduction | 1,430 | 33.8% |
-| Expired | 1,301 | 30.8% |
-| Low Demand | 1,191 | 28.2% |
-| Storage Issue | 308 | 7.3% |
+| 1 day | 37% | 33–38% |
+| 2 days | 27% | 25–28% |
+| 4 days | 19% | 19–20% |
+| 7 days | 15% | 13–17% |
+
+**6. Warmer storage goes with more waste, but the link is weaker.** Among records with waste, the waste rate rises with storage temperature (rho = 0.19) and falls with shelf life (rho = -0.28). Items stored warmer also tend to have shorter shelf lives (r = -0.49), so part of the temperature pattern may reflect shelf life.
+
+**7. Business type affects volume, not rate.** Supermarkets produce 46% of wasted units, but they also make 45% of purchases. Waste rate did not differ significantly between business types (adjusted p = 0.39).
+
+**8. There is no clear seasonal pattern.** The average monthly waste rate stayed between 3.4% and 4.1% all year, and whether a record had waste was not linked to the month (adjusted p = 0.81).
 
 ## Hypothesis tests
 
